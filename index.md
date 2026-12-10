@@ -16,6 +16,11 @@ Strong foundations in Machine learning, Information & Communication theory, Cont
 [Google Scholar Profile](https://scholar.google.com/citations?user=4TFrfo0AAAAJ)
 
 * 09/2026: [Efficient Memory-constrained Video Object Segmentation via Subspace Optimization](https://arxiv.org/pdf/2611.28087) *Accepted at WACV2027 - Algorithm Track*
+  <div style="margin: 10px 0 14px 0;">
+    <a href="https://arxiv.org/pdf/2611.28087" target="_blank" rel="noopener">
+      <img src="{{ '/assets/wacv_preview.png' | relative_url }}" alt="Spectral Heatmaps Preview - WACV 2027" style="max-width: 100%; border-radius: 6px; border: 1px solid #e1e4e8; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+    </a>
+  </div>
 
 * 09/2026: [Large language models for fault diagnosis in smart manufacturing: A comprehensive review](https://www.sciencedirect.com/science/article/pii/S2667305326000888)
 * 2025: Working as Applied AI Engineer

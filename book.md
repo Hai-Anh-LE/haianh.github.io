@@ -186,6 +186,30 @@ My dream is to write a book "Foundations of Abcxyz" one day :D.
       <p class="book-author">Amos Lapidoth</p>
     </div>
   </div>
+
+  <div class="book-card">
+    <div class="book-cover-wrap">
+      <a href="https://mitpress.mit.edu/9780262039246/reinforcement-learning/" target="_blank" rel="noopener">
+        <img class="book-cover" src="{{ '/assets/books/reinforcement-learning.jpg' | relative_url }}" alt="Reinforcement Learning: An Introduction" loading="lazy">
+      </a>
+    </div>
+    <div class="book-info">
+      <h3 class="book-title"><a href="https://mitpress.mit.edu/9780262039246/reinforcement-learning/" target="_blank" rel="noopener">Reinforcement Learning: An Introduction</a></h3>
+      <p class="book-author">Richard S. Sutton and Andrew G. Barto</p>
+    </div>
+  </div>
+
+  <div class="book-card">
+    <div class="book-cover-wrap">
+      <a href="https://link.springer.com/book/10.1007/978-3-031-64399-6" target="_blank" rel="noopener">
+        <img class="book-cover" src="{{ '/assets/books/side-channel-analysis.jpg' | relative_url }}" alt="Mathematical Foundations for Side-Channel Analysis of Cryptographic Systems" loading="lazy">
+      </a>
+    </div>
+    <div class="book-info">
+      <h3 class="book-title"><a href="https://link.springer.com/book/10.1007/978-3-031-64399-6" target="_blank" rel="noopener">Mathematical Foundations for Side-Channel Analysis of Cryptographic Systems</a></h3>
+      <p class="book-author">Wei Cheng, Sylvain Guilley, Olivier Rioul</p>
+    </div>
+  </div>
 </div>
 
 ## Others
