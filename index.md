@@ -18,7 +18,7 @@ Strong foundations in Machine learning, Information & Communication theory, Cont
 * 09/2026: [Efficient Memory-constrained Video Object Segmentation via Subspace Optimization](https://arxiv.org/pdf/2611.28087) *Accepted at WACV2027 - Algorithm Track*
   <div style="margin: 10px 0 14px 0;">
     <a href="https://arxiv.org/pdf/2611.28087" target="_blank" rel="noopener">
-      <img src="{{ '/assets/wacv_preview.png' | relative_url }}" alt="Spectral Heatmaps Preview - WACV 2027" style="max-width: 100%; border-radius: 6px; border: 1px solid #e1e4e8; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+      <img src="{{ '/assets/wacv_preview.png' | relative_url }}" alt="Spectral Heatmaps Preview - WACV 2027" style="max-width: 480px; width: 100%; border-radius: 6px; border: 1px solid #e1e4e8; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
     </a>
   </div>
 
